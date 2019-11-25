@@ -3,7 +3,6 @@
 **Help**  
 * [FAQ](FAQ)
 * [Documentation](http://touchscript.github.io/docs/)
-* [Forum](http://touchprefab.com/index.php)
 * [Issues](https://github.com/TouchScript/TouchScript/issues)
   
 **Basic**  
